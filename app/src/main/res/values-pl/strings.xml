@@ -352,7 +352,6 @@
     <string name="email_pick_failed">Nie udało się wybrać adresu e-mail.</string>
     <string name="encrypted">Ustaw jako zaszyfrowane</string>
     <string name="end_to_end_encryption_certificate_unavailable">Nie można pobrać certyfikatu serwera</string>
-    <string name="end_to_end_encryption_certificate_verification_failed">Nie udało się zweryfikować klucza publicznego</string>
     <string name="end_to_end_encryption_confirm_button">Włącz szyfrowanie</string>
     <string name="end_to_end_encryption_decrypting">Odszyfrowywanie…</string>
     <string name="end_to_end_encryption_dialog_close">Zamknij</string>
@@ -608,6 +607,8 @@
     <string name="logs_menu_refresh">Odśwież</string>
     <string name="logs_menu_search">Przeszukaj dziennik</string>
     <string name="logs_menu_send">Wyślij dziennik e-mailem</string>
+    <string name="logs_menu_share">Udostępnij</string>
+    <string name="logs_open_in_files">Otwórz w Plikach</string>
     <string name="logs_status_filtered">Dziennik: %1$d kB, zapytanie dopasowane %2$d/%3$d w %4$d ms</string>
     <string name="logs_status_loading">Wczytywanie…</string>
     <string name="logs_status_not_filtered">Dziennik: %1$d kB, bez filtra</string>

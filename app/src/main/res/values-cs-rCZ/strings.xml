@@ -350,7 +350,6 @@
     <string name="email_pick_failed">Nepodařilo se vybrat e-mailovou adresu.</string>
     <string name="encrypted">Nastavit jako šifrované</string>
     <string name="end_to_end_encryption_certificate_unavailable">Nedaří se získat certifikát serveru</string>
-    <string name="end_to_end_encryption_certificate_verification_failed">Nepodařilo se ověřit platnost veřejného klíče</string>
     <string name="end_to_end_encryption_confirm_button">Nastavit šifrování</string>
     <string name="end_to_end_encryption_decrypting">Rozšifrovávání …</string>
     <string name="end_to_end_encryption_dialog_close">Zavřít</string>
@@ -609,6 +608,8 @@
     <string name="logs_menu_refresh">Načíst znovu</string>
     <string name="logs_menu_search">Prohledat záznamy událostí</string>
     <string name="logs_menu_send">Posílat záznamy událostí e-mailem</string>
+    <string name="logs_menu_share">Nasdílet</string>
+    <string name="logs_open_in_files">Otevřít v aplikaci Soubory</string>
     <string name="logs_status_filtered">Záznamy událostí: %1$d kB, dotazu odpovídalo %2$d / %3$d za %4$d ms</string>
     <string name="logs_status_loading">Načítání …</string>
     <string name="logs_status_not_filtered">Záznamy událostí: %1$d kB, žádný filtr</string>

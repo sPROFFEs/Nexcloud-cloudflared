@@ -357,7 +357,6 @@
     <string name="email_pick_failed">Fallo al seleccionar dirección de correo.</string>
     <string name="encrypted">Establecer como cifrado</string>
     <string name="end_to_end_encryption_certificate_unavailable">No fue posible recuperar el certificado del servidor</string>
-    <string name="end_to_end_encryption_certificate_verification_failed">Fallo al verificar la clave pública</string>
     <string name="end_to_end_encryption_confirm_button">Configurar cifrado</string>
     <string name="end_to_end_encryption_decrypting">Descifrando…</string>
     <string name="end_to_end_encryption_dialog_close">Cerrar</string>
@@ -619,6 +618,8 @@
     <string name="logs_menu_refresh">Recargar</string>
     <string name="logs_menu_search">Buscar registros</string>
     <string name="logs_menu_send">Enviar los registros por email</string>
+    <string name="logs_menu_share">Compartir</string>
+    <string name="logs_open_in_files">Abrir en Archivos</string>
     <string name="logs_status_filtered">Registros: %1$d kB, la búsqueda coincide con %2$d/%3$d en %4$d ms</string>
     <string name="logs_status_loading">Cargando…</string>
     <string name="logs_status_not_filtered">Registrós: %1$d kB, sin filtros</string>

@@ -50,7 +50,6 @@ jobs:
                 : "${KEYSTORE_BASE64:?Missing CLOUDFLARED_KEYSTORE_BASE64 secret}"
                 : "${KEYSTORE_PASSWORD:?Missing CLOUDFLARED_KEYSTORE_PASSWORD secret}"
                 : "${EXPECTED_CERT:?Missing CLOUDFLARED_CERT_SHA256 variable}"
-                sdkmanager 'build-tools;37.0.0'
                 build_tools="$ANDROID_HOME/build-tools/37.0.0"
                 keystore=$(mktemp)
                 trap 'rm -f "$keystore"' EXIT

@@ -138,6 +138,7 @@
     <string name="auto_upload_file_behaviour_kept_in_folder">beholdt i den oprindelige mappe, da den er skrivebeskyttet</string>
     <string name="auto_upload_low_battery_warning_info">Lavt batteri, upload kan tage længere tid</string>
     <string name="auto_upload_on_wifi">Upload kun på ubegrænset wifi</string>
+    <string name="auto_upload_overview_empty_folder">Mappen er tom</string>
     <string name="auto_upload_path">/AutoUpload</string>
     <string name="auto_upload_sub_folder_warning">Denne mappe er allerede med i den overordnede mappes synkronisering, hvilket kan give dobbelte uploads</string>
     <string name="auto_upload_sync_now_action">Synkroniser nu</string>
@@ -168,8 +169,10 @@
     <string name="backup_list_adapter_local_contacts">Lokale kontakter</string>
     <string name="backup_settings">Indstillinger for backup</string>
     <string name="backup_title">Backup af kontakter og kalender</string>
+    <string name="battery_optimization_banner_message">Nextclouds batteriforbrug er begrænset, så Android kan forsinke automatisk upload. Med ubegrænset batteriforbrug fortsætter automatisk upload også i strømsparetilstand.</string>
     <string name="battery_optimization_close">Luk</string>
     <string name="battery_optimization_disable">Deaktiver</string>
+    <string name="battery_optimization_exempt_action">Tillad ubegrænset batteriforbrug</string>
     <string name="battery_optimization_message">Din enhed har muligvis batterioptimering aktiveret. Automatisk upload virker kun korrekt, hvis du undtager denne app fra den.</string>
     <string name="battery_optimization_title">Batterioptimering</string>
     <string name="bottom_navigation_menu_assistant_label">Assistent</string>
@@ -225,9 +228,11 @@
     <string name="community_beta_headline">Test versionen under udvikling</string>
     <string name="community_beta_text">Dette omfatter alle kommende funktioner og er helt på forkant. Der kan opstå fejl, og hvis det sker, så rapportér det, du finder.</string>
     <string name="community_contribute_forum_forum">forum</string>
+    <string name="community_contribute_forum_help">Hjælp andre på %1$s</string>
     <string name="community_contribute_forum_text">Hjælp andre på</string>
     <string name="community_contribute_github_text">Gennemse, ret og skriv kode – se %1$s for detaljer.</string>
     <string name="community_contribute_headline">Bidrag aktivt</string>
+    <string name="community_contribute_translate_app">%1$s appen</string>
     <string name="community_contribute_translate_text">Appen</string>
     <string name="community_contribute_translate_translate">Oversæt</string>
     <string name="community_dev_direct_download">Hent udviklingsversion direkte</string>
@@ -397,11 +402,9 @@
     <string name="encryption_encrypt_unavailable">Mappen kan ikke krypteres. End-to-end-kryptering er ikke konfigureret på denne server.</string>
     <string name="encryption_key_checking_keys">Kontrollerer nøgler …</string>
     <string name="encryption_key_handle_folder_read_only_description">Krypteringsnøglerne for denne konto er fjernet eller erstattet, så indholdet i mappen kan ikke længere dekrypteres.\n\nMappen er skrivebeskyttet fra nu af. Sikkerhedskopiér mappen, og konfigurer din nye krypteringsnøgle i indstillingerne for at bruge krypterede mapper igen.</string>
-    <string name="encryption_key_handle_key_keys_only_on_device_description">Krypteringsnøglen på denne enhed er ikke længere gyldig. Nøglerne er tilbagekaldt fra serveren. \n\nFjern krypteringen lokalt i indstillingerne for at oprette en ny krypteret mappe.</string>
-    <string name="encryption_key_handle_key_keys_only_on_device_outdated_description">Krypteringsnøglen på denne enhed er ikke længere gyldig. Nøglerne er tilbagekaldt fra serveren. \n\nSikkerhedskopiér den krypterede mappe, du har oprettet tidligere. \n\nFjern derefter krypteringen lokalt i indstillingerne for at oprette en ny krypteret mappe.</string>
     <string name="encryption_key_handle_key_removed_title">Krypteringsnøglerne er ændret</string>
+    <string name="encryption_key_handle_keys_changed_on_server_description">Krypteringsnøglerne på serveren er fjernet eller erstattet, så krypterede mapper er skrivebeskyttede på denne enhed.\n\nFor at fortsætte med end-to-end-kryptering skal du sikkerhedskopiere dine krypterede filer, fjerne krypteringen lokalt i indstillingerne og konfigurere den igen.</string>
     <string name="encryption_key_handle_no_keys_description">Mappen kan ikke åbnes, fordi dens krypteringsnøgler ikke længere findes på denne enhed eller på serveren.</string>
-    <string name="encryption_key_handle_setup_new_key_before_encrypting_description">Krypteringsnøglerne for denne konto er fjernet eller erstattet.\n\nKonfigurer din nye krypteringsnøgle i indstillingerne, før du krypterer en mappe.</string>
     <string name="encryption_new_folder_check_failed">Dine krypteringsnøgler kunne ikke kontrolleres. Prøv at oprette mappen igen.</string>
     <string name="encryption_new_folder_no_network">Serveren kan ikke nås. Prøv at oprette mappen igen senere.</string>
     <string name="encryption_new_folder_unavailable">Der kan ikke oprettes krypterede mapper. End-to-end-kryptering er ikke konfigureret på denne server.</string>
@@ -410,8 +413,8 @@
     <string name="encryption_open_no_network">Serveren kan ikke nås. Prøv at åbne mappen igen senere.</string>
     <string name="encryption_open_unavailable">Mappen kan ikke åbnes. End-to-end-kryptering er ikke konfigureret på denne server.</string>
     <string name="end_to_end_encryption_certificate_unavailable">Servercertifikatet kunne ikke hentes</string>
-    <string name="end_to_end_encryption_certificate_verification_failed">Kunne ikke bekræfte den offentlige nøgle</string>
     <string name="end_to_end_encryption_confirm_button">Indstil kryptering</string>
+    <string name="end_to_end_encryption_could_not_verify_certificate">Krypteringscertifikatet kunne ikke verificeres</string>
     <string name="end_to_end_encryption_decrypting">Dekrypterer …</string>
     <string name="end_to_end_encryption_dialog_close">Luk</string>
     <string name="end_to_end_encryption_enter_passphrase_to_access_files">Indtast dit kodeudtryk for at få adgang til dine filer</string>
@@ -445,6 +448,7 @@
     <string name="error_report_issue_action">Rapporter</string>
     <string name="error_report_issue_text">Rapportere problem til tracker? (kræver en GitHub-konto)</string>
     <string name="error_retrieving_file">Fejl ved hentning af fil</string>
+    <string name="error_retrieving_mnemonic">Fejl ved hentning af huskesætningen!</string>
     <string name="error_retrieving_templates">Fejl ved hentning af skabeloner</string>
     <string name="error_saving_local_file">Fejl ved lagring af lokal fil</string>
     <string name="error_setting_status_message">Fejl under angivelse af statusbesked!</string>
@@ -672,14 +676,19 @@
     <string name="log_send_no_mail_app">Der blev ikke fundet nogen app til at sende logfiler. Installer en e-mailklient.</string>
     <string name="login">Log ind</string>
     <string name="login_url_helper_text">Linket til din %1$s-webbrugerflade, når du åbner den i browseren.</string>
+    <string name="logs_exported">Logfiler er eksporteret</string>
     <string name="logs_menu_delete">Slet logs</string>
     <string name="logs_menu_export">Eksportér logfiler</string>
     <string name="logs_menu_refresh">Opdater</string>
     <string name="logs_menu_search">Søg i log</string>
     <string name="logs_menu_send">Send logs på mail</string>
+    <string name="logs_menu_share">Del</string>
+    <string name="logs_no_files_app">Der blev ikke fundet nogen app til at åbne mappen Download</string>
+    <string name="logs_open_in_files">Åbn i Filer</string>
     <string name="logs_status_filtered">Logs: %1$d kB, forespørgslen fandt %2$d / %3$d på %4$d ms</string>
     <string name="logs_status_loading">Indlæser …</string>
     <string name="logs_status_not_filtered">Logs: %1$d kB, ingen filter</string>
+    <string name="logs_summary">Del disse oplysninger for at få support til appen</string>
     <string name="logs_title">Logs</string>
     <string name="maintenance_mode">Serveren er i vedligeholdelsestilstand</string>
     <string name="manage_space_auto_upload_clear_data">Slet automatisk uploadede filer lokalt</string>
@@ -786,6 +795,7 @@
     <string name="pin_shortcut_label">Åbn %1$s</string>
     <string name="player_audio_title_with_artist">%1$s • %2$s</string>
     <string name="player_control_view_next_button_content_description">Knappen Næste</string>
+    <string name="player_control_view_play_mode_button_content_description">Knap til afspilningstilstand</string>
     <string name="player_control_view_play_pause_button_content_description">Knappen Afspil/Pause</string>
     <string name="player_control_view_previous_button_content_description">Knappen Forrige</string>
     <string name="player_control_view_random_button_content_description">Knappen Bland</string>
@@ -795,6 +805,9 @@
     <string name="player_media_controls_close_action_title">Luk</string>
     <string name="please_select_a_server">Vælg en server …</string>
     <string name="power_save_check_dialog_message">Hvis du deaktiverer tjek af strømsparetilstand, kan filer blive uploadet, når batteriet er lavt!</string>
+    <string name="power_saving_banner_ignored_by_app_message">Strømsparetilstand er slået til, men Nextcloud har ubegrænset batteriforbrug, så automatisk upload fortsætter.</string>
+    <string name="power_saving_banner_restricting_app_message">Strømsparetilstand er slået til, så automatisk upload er sat på pause, indtil du slår den fra.</string>
+    <string name="power_saving_settings_action">Åbn indstillinger for strømsparetilstand</string>
     <string name="pref_behaviour_entries_delete_file">slettet</string>
     <string name="pref_behaviour_entries_keep_file">beholdt i den oprindelige mappe</string>
     <string name="pref_behaviour_entries_move">flyttet til app-mappen</string>
@@ -839,6 +852,7 @@
     <string name="prefs_instant_upload_path_use_subfolders_title">Anvend undermapper</string>
     <string name="prefs_instant_upload_subfolder_rule_title">Indstillinger for undermapper</string>
     <string name="prefs_keys_exist">Tilføj end-to-end-kryptering til denne klient</string>
+    <string name="prefs_keys_exist_summary">End-to-end-kryptering er allerede sat op på en anden klient. Indtast din huskesætning, så denne klient kan synkronisere og dekryptere filerne.</string>
     <string name="prefs_license">Licens</string>
     <string name="prefs_lock">Adgangskode til appen</string>
     <string name="prefs_lock_device_credentials_enabled">Enhedslegitimationsoplysninger aktiveret</string>
@@ -1142,6 +1156,7 @@
     <string name="two_way_sync_activity_empty_list_desc">Aktivér tovejssynkronisering under fanen Detaljer for den pågældende mappe for at konfigurere en mappe til tovejssynkronisering.</string>
     <string name="two_way_sync_activity_empty_list_title">Tovejssynkronisering er ikke konfigureret</string>
     <string name="two_way_sync_activity_title">Intern tovejssynkronisering</string>
+    <string name="two_way_sync_file_details_enable">Aktivér intern tovejssynkronisering</string>
     <string name="unexpected_error_occurred">Der opstod en uventet fejl</string>
     <string name="unified_search_fragment_calendar_event_not_found">Begivenheden blev ikke fundet. Du kan altid synkronisere for at opdatere. Omdirigerer til web …</string>
     <string name="unified_search_fragment_contact_not_found">Kontakten blev ikke fundet. Du kan altid synkronisere for at opdatere. Omdirigerer til web …</string>
@@ -1231,6 +1246,7 @@
     <string name="uploader_upload_failed_credentials_error">Upload mislykkedes, log ind igen</string>
     <string name="uploader_upload_failed_sync_conflict_error">Konflikt ved upload af fil</string>
     <string name="uploader_upload_failed_sync_conflict_error_content">Vælg, hvilken version af %1$s der skal beholdes</string>
+    <string name="uploader_upload_failed_sync_conflict_error_content_expanded">Vælg, hvilken version af %1$s der skal beholdes. Du kan fjerne eller genoptage den fra listen over uploads.</string>
     <string name="uploader_upload_failed_ticker">Upload mislykkedes</string>
     <string name="uploader_upload_files_behaviour">Indstilling for upload:</string>
     <string name="uploader_upload_files_behaviour_move_to_nextcloud_folder">Flyt filen til mappen %1$s</string>

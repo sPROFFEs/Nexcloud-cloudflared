@@ -2,11 +2,11 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 [versions]
-androidCommonLibraryVersion = "0.35.0"
+androidCommonLibraryVersion = "0.35.1"
 androidGifDrawableVersion = "1.2.32"
 androidImageCropperVersion = "4.7.0"
-androidLibraryVersion ="2.27.0"
-androidOpensslVersion = "3.5.6.1"
+androidLibraryVersion ="2.27.1"
+androidOpensslVersion = "3.5.10.1"
 androidPluginVersion = "9.5.0"
 androidsvgVersion = "1.4"
 androidxTestVersion = "1.7.0"
@@ -40,6 +40,7 @@ glide = "5.0.9"
 gsonVersion = "2.15.0"
 ical4jVersion = "4.4.0"
 jackrabbitWebdavVersion = "2.13.5"
+jacksonCoreVersion = "2.23.0"
 jacoco = "0.8.14"
 jsonVersion = "20250517"
 junit = "4.13.2"

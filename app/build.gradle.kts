@@ -57,6 +57,9 @@ configurations.configureEach {
                 "org.jacoco" -> {
                     useVersion(libs.versions.jacoco.get())
                 }
+                "com.fasterxml.jackson.core" if requested.name == "jackson-core" -> {
+                    useVersion(libs.versions.jacksonCoreVersion.get())
+                }
                 "commons-logging" if requested.name == "commons-logging" -> {
                     useTarget(libs.slfj)
                 }
@@ -111,8 +114,8 @@ android {
         targetSdk = 36
         // mayor.minor.hotfix.increment (for increment: 01-50=Alpha / 51-89=RC / 90-99=stable)
         // xx   .xxx  .xx    .xx
-        versionCode = 350010091
-        versionName = "35.1.0-cf1"
+        versionCode = 350010191
+        versionName = "35.1.1-cf1"
 
         buildConfigField("boolean", "CI", ciBuild.toString())
         buildConfigField("boolean", "RUNTIME_PERF_ANALYSIS", perfAnalysis.toString())
@@ -373,6 +376,9 @@ dependencies {
 
     // region Media3
     implementation(libs.bundles.media3)
+    constraints {
+        implementation(transitive.guava)
+    }
     // endregion
 
     // region Room
